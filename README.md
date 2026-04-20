@@ -2,8 +2,8 @@
 
 ## Hai! I'm Ivy!
 
-Tiny programmer, big ideas
-Powered by curiosity, tea, and questionable design decisions  
+Smol programmer, big ideas (and even less focus)
+Powered by curiosity, tea, and a questionable sleep schedule
 
 ⋆｡°✩ ⋆｡°✩ ⋆｡°✩⋆｡°✩ ⋆｡°✩ ⋆｡°✩⋆｡°✩ ⋆｡°✩ ⋆｡°✩⋆｡°✩ ⋆｡°⋆｡°✩ ⋆｡°✩⋆｡
 
@@ -12,10 +12,10 @@ Powered by curiosity, tea, and questionable design decisions
 ### What I'm Up To
 
 * Building my own [Game Engine](https://github.com/IvyMycelia/game_engine) (Because I like pain and control)
-* Poking at bio + computing (DNA Storage, Logic, Weird Science)
-* Making simulation-heavy games with tiny autonomous guys
+* Poking at bio + computing (DNA Storage, Logic, CRISP-R, Mycology)
+* Creating a [Compiler](httpsL//github.com/IvyMycelia/flower)
+* Making simulation-heavy games with tiny autonomous dudes and dudettes running around
 * Creating a [Custom Terminal](https://github.com/IvyMycelia/slate)
-* Breaking systems to see how they tick
 
 
 ### Things I Like Working With
@@ -29,6 +29,7 @@ Powered by curiosity, tea, and questionable design decisions
 ### Current ***Special*** Interests
 
 * Game Engines
+* Compiler Design
 * Biotech & Sustainability
 * FOSS Projects
 * Learning things the hard way (woohooo)
@@ -46,7 +47,7 @@ Powered by curiosity, tea, and questionable design decisions
 * Graphics & Windowing: OpenGL + GLFW3 + C
 * Automation & Scripting: Myco + Python + Lua
 * Web Development: Vanilla || OR || React.js + Myco + HTML + Tailwind
-* General Software Development: Serrate || OR || Java
+* General Software Development: C || OR || Java
 
 ────── ୨୧ ✦ ୨୧ ─────── 
 
