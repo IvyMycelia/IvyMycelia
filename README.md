@@ -13,7 +13,7 @@ Powered by curiosity, tea, and a questionable sleep schedule
 
 * Building my own [Game Engine](https://github.com/IvyMycelia/game_engine) (Because I like pain and control)
 * Poking at bio + computing (DNA Storage, Logic, CRISP-R, Mycology)
-* Creating a [Compiler](httpsL//github.com/IvyMycelia/flower)
+* Creating a [Compiler](https://github.com/IvyMycelia/flower)
 * Making simulation-heavy games with tiny autonomous dudes and dudettes running around
 * Creating a [Custom Terminal](https://github.com/IvyMycelia/slate)
 
